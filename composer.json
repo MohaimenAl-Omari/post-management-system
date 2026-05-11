@@ -1,0 +1,14 @@
+{
+    "name": "test/new-login-project22",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/",
+            "Router\\": "Router/",
+            "includes\\": "includes/"
+        }
+    },
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

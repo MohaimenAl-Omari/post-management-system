@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /NewLoginProject22/
+RewriteRule ^app/View/ - [F,L]
+ErrorDocument 403 /NewLoginProject22/public_errors/403.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
